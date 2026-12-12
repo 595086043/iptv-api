@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-10 08:34:09,http://go.kdsvip.top/ysp/cctv2$订阅源
+2026-12-12 11:03:47,http://go.kdsvip.top/ysp/cctv2$订阅源
 
 📺央视频道,#genre#
 CCTV-2,http://go.kdsvip.top/ysp/cctv2$订阅源
@@ -13,10 +13,10 @@ CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8$订阅源
 CCTV-16,http://go.kdsvip.top/ysp/cctv16$订阅源
 
 📡卫视频道,#genre#
-浙江卫视,http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8$订阅源
-浙江卫视,http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8$订阅源
 浙江卫视,http://ali-xwl.cztv.com/live/channel01720Plxw.m3u8$订阅源
 浙江卫视,http://ali-xwl.cztv.com/live/channel01720Plxw.m3u8$订阅源
+浙江卫视,http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8$订阅源
+浙江卫视,http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8$订阅源
 安徽卫视,http://go.kdsvip.top/ysp/ahws$订阅源
 重庆卫视,http://go.kdsvip.top/ysp/cqws$订阅源
 东南卫视,http://go.kdsvip.top/ysp/dnws$订阅源
